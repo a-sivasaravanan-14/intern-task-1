@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Jordan Taylor — Semantic HTML5 &amp; Accessibility Work</title>
+  <meta name="description" content="Explore semantic HTML5 and WCAG 2.2 AA accessibility projects by Jordan Taylor, complete with interactive category filters and technical implementation notes.">
+  <meta name="author" content="Jordan Taylor (Editable Portfolio Template)">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Projects — Jordan Taylor Portfolio">
+  <meta property="og:description" content="Independent semantic HTML5 project entries with technology stacks and accessibility highlights.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Jordan Taylor</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html" aria-current="page">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-intro" aria-labelledby="projects-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Projects</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Portfolio Showcase</p>
+        <h1 id="projects-heading">Projects &amp; Case Studies</h1>
+        <p class="lead">
+          Each project below is marked up as a self-contained <code>&lt;article&gt;</code> entry.
+          Sample URLs are omitted until real repositories are published; use the inquiry links to
+          request a walkthrough or inspect the technical breakdown.
+        </p>
+      </div>
+    </section>
+
+    <!-- Project Showcase Section with accessible filter controls -->
+    <section class="section" aria-labelledby="showcase-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="showcase-heading">All Projects</h2>
+
+          <!-- Accessible filter toolbar using aria-pressed -->
+          <div class="filter-bar" role="group" aria-label="Filter projects by focus area">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+              All (3)
+            </button>
+            <button type="button" class="filter-btn" data-filter="html" aria-pressed="false">
+              Semantic HTML
+            </button>
+            <button type="button" class="filter-btn" data-filter="a11y" aria-pressed="false">
+              Accessibility
+            </button>
+            <button type="button" class="filter-btn" data-filter="js" aria-pressed="false">
+              Vanilla JS
+            </button>
+          </div>
+          <p id="filter-status" class="sr-only" aria-live="polite">Showing all 3 projects.</p>
+        </header>
+
+        <div class="projects-stack">
+          <!-- Independent Project Entry 1 -->
+          <article
+            id="project-semantic-docs"
+            class="card project-entry"
+            data-categories="html a11y"
+            aria-labelledby="project-title-1"
+          >
+            <figure class="project-entry-media">
+              <img
+                src="assets/images/project-semantic-docs.svg"
+                alt="Mockup of a semantic documentation interface with left sidebar navigation and multi-card content grid"
+                width="640"
+                height="400"
+              >
+              <figcaption>
+                Placeholder visual — Semantic Documentation Layout architecture preview.
+              </figcaption>
+            </figure>
+
+            <div class="project-entry-content">
+              <header class="project-entry-header">
+                <p class="project-meta">
+                  <span>Documentation Architecture</span>
+                  <time datetime="2026-10">October 2026</time>
+                </p>
+                <h3 id="project-title-1">Semantic Documentation Layout</h3>
+              </header>
+
+              <p>
+                A clean documentation template built to demonstrate clear landmark separation
+                between primary navigation, table-of-contents sidebars, and article prose without
+                div-heavy wrappers.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>ARIA Landmarks</li>
+                <li>Responsive Typography</li>
+              </ul>
+
+              <!-- Native <details> / <summary> disclosure widget -->
+              <details class="project-details">
+                <summary>Technical &amp; Accessibility Highlights</summary>
+                <ul class="bullet-list">
+                  <li>Single <code>&lt;h1&gt;</code> per page with sequential heading levels.</li>
+                  <li>Keyboard skip link and sticky landmark navigation.</li>
+                  <li>Zero external CSS or JavaScript dependencies.</li>
+                </ul>
+              </details>
+
+              <div class="project-actions">
+                <a
+                  class="btn btn-secondary"
+                  href="contact.html?subject=Walkthrough%3A%20Semantic%20Documentation%20Layout"
+                >
+                  Request Walkthrough
+                </a>
+                <span class="repo-placeholder">
+                  GitHub / Live Demo: Add your verified URL before publishing
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Independent Project Entry 2 -->
+          <article
+            id="project-a11y-form"
+            class="card project-entry"
+            data-categories="a11y js html"
+            aria-labelledby="project-title-2"
+          >
+            <figure class="project-entry-media">
+              <img
+                src="assets/images/project-a11y-form.svg"
+                alt="Mockup of an accessible contact form paired with a WCAG AA compliance indicator"
+                width="640"
+                height="400"
+              >
+              <figcaption>
+                Placeholder visual — Accessible Form Validation Pattern layout.
+              </figcaption>
+            </figure>
+
+            <div class="project-entry-content">
+              <header class="project-entry-header">
+                <p class="project-meta">
+                  <span>Accessible Forms</span>
+                  <time datetime="2026-11">November 2026</time>
+                </p>
+                <h3 id="project-title-2">Accessible Form Validation Pattern</h3>
+              </header>
+
+              <p>
+                A reusable Vanilla JavaScript validation module designed around WCAG 2.2 error
+                identification and suggestion guidelines, connecting field hints and inline errors
+                via <code>aria-describedby</code>.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5 Validation</li>
+                <li>Vanilla JS</li>
+                <li>ARIA Live Regions</li>
+                <li>WCAG 2.2 AA</li>
+              </ul>
+
+              <details class="project-details">
+                <summary>Technical &amp; Accessibility Highlights</summary>
+                <ul class="bullet-list">
+                  <li>Focuses an accessible error summary on invalid submission.</li>
+                  <li>Updates <code>aria-invalid</code> dynamically as users correct inputs.</li>
+                  <li>Tested right inside the <a href="contact.html">Contact page</a> of this site.</li>
+                </ul>
+              </details>
+
+              <div class="project-actions">
+                <a class="btn btn-primary" href="contact.html">Try Live Form Pattern</a>
+                <span class="repo-placeholder">
+                  GitHub / Live Demo: Integrated directly in contact.html
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Independent Project Entry 3 -->
+          <article
+            id="project-task-board"
+            class="card project-entry"
+            data-categories="js html"
+            aria-labelledby="project-title-3"
+          >
+            <figure class="project-entry-media">
+              <img
+                src="assets/images/project-task-board.svg"
+                alt="Mockup of a three-column responsive task board with status badges"
+                width="640"
+                height="400"
+              >
+              <figcaption>
+                Placeholder visual — Keyboard-Friendly Study Planner Board concept.
+              </figcaption>
+            </figure>
+
+            <div class="project-entry-content">
+              <header class="project-entry-header">
+                <p class="project-meta">
+                  <span>Interactive UI</span>
+                  <time datetime="2026-12">December 2026</time>
+                </p>
+                <h3 id="project-title-3">Keyboard-Friendly Study Planner Board</h3>
+              </header>
+
+              <p>
+                A multi-column task board concept using semantic lists, clear status indicators that
+                do not rely on color alone, and keyboard controls for moving items across stages.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5 Lists</li>
+                <li>Flexbox &amp; Grid</li>
+                <li>Vanilla JS</li>
+                <li>Focus Management</li>
+              </ul>
+
+              <details class="project-details">
+                <summary>Technical &amp; Accessibility Highlights</summary>
+                <ul class="bullet-list">
+                  <li>Every card status uses both text labels and visual accents.</li>
+                  <li>No horizontal scroll on narrow mobile viewports.</li>
+                  <li>Respects <code>prefers-reduced-motion</code> for transitions.</li>
+                </ul>
+              </details>
+
+              <div class="project-actions">
+                <a
+                  class="btn btn-secondary"
+                  href="contact.html?subject=Walkthrough%3A%20Study%20Planner%20Board"
+                >
+                  Request Walkthrough
+                </a>
+                <span class="repo-placeholder">
+                  GitHub / Live Demo: Add your verified URL before publishing
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="aside-band" aria-labelledby="aside-projects-heading">
+    <div class="container aside-card">
+      <div>
+        <h2 id="aside-projects-heading">Placeholder Link Integrity Policy</h2>
+        <p>
+          To avoid fabricated external links, repository URLs are kept as explicit editable
+          placeholders until you connect your real GitHub repositories.
+        </p>
+      </div>
+      <a class="btn btn-secondary" href="about.html">View Skills &amp; Background</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Jordan Taylor</p>
+        <p class="footer-note">
+          Editable personal portfolio template built with semantic HTML5, CSS3, and Vanilla
+          JavaScript.
+        </p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Contact Details</h2>
+        <address class="footer-address">
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <span>City, Country (Placeholder Location)</span>
+        </address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>
+        &copy; <time datetime="2026">2026</time> Jordan Taylor (Placeholder Portfolio). Built for
+        HTML5 Semantic Structure &amp; Accessibility.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

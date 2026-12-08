@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Jordan Taylor — Frontend Developer &amp; Accessibility Portfolio</title>
+  <meta name="description" content="Personal portfolio template of Jordan Taylor, an aspiring frontend developer focused on semantic HTML5 architecture, WCAG 2.2 AA accessibility, and responsive web design.">
+  <meta name="author" content="Jordan Taylor (Editable Portfolio Template)">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Jordan Taylor — Frontend Developer &amp; Accessibility Portfolio">
+  <meta property="og:description" content="Explore semantic HTML5 projects, technical skills, and accessible web engineering work.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Skip link allows keyboard and screen-reader users to bypass repeated navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header: Top-level banner landmark shared consistently across all four pages -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Jordan Taylor</span>
+      </a>
+
+      <!-- Accessible mobile navigation toggle button -->
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <!-- Primary Navigation Landmark -->
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Primary Main Content Landmark: Exactly one <main> per document -->
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section: Introductory personal summary, headline, actions, and profile figure -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Frontend Development &amp; Web Accessibility</p>
+          <h1 id="hero-heading">Building clear, semantic, and accessible interfaces for everyone.</h1>
+          <p class="lead">
+            Hello, I am <strong>Jordan Taylor</strong> (editable portfolio template), an aspiring frontend
+            developer passionate about semantic HTML5 structure, WCAG 2.2 AA compliance, and clean,
+            framework-free web engineering.
+          </p>
+          <div class="button-group">
+            <a class="btn btn-primary" href="projects.html">Explore Projects</a>
+            <a class="btn btn-secondary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="about.html">About &amp; Skills</a>
+          </div>
+        </div>
+
+        <!-- Figure & Figcaption: Semantic media container for the developer profile illustration -->
+        <figure class="hero-figure">
+          <img
+            src="assets/images/profile-placeholder.svg"
+            alt="Minimalist developer profile placeholder illustration with geometric code accent"
+            width="480"
+            height="480"
+          >
+          <figcaption>
+            Placeholder profile illustration — replace with your personal headshot before publishing.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Skills Overview Section -->
+    <section class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Core Capabilities</p>
+          <h2 id="skills-heading">Foundational Frontend Skills</h2>
+          <p class="section-intro">
+            Focused on durable web standards that improve usability, search visibility, and keyboard
+            and screen-reader compatibility.
+          </p>
+        </header>
+
+        <ul class="skills-grid">
+          <li class="card skill-card">
+            <h3>Semantic HTML5</h3>
+            <p>
+              Structuring documents with meaningful landmarks, proper heading outlines, and native
+              interactive controls instead of generic wrapper tags.
+            </p>
+          </li>
+          <li class="card skill-card">
+            <h3>WCAG 2.2 AA Accessibility</h3>
+            <p>
+              Designing keyboard-first flows, visible focus states, sufficient color contrast, and
+              targeted ARIA attributes where native semantics need support.
+            </p>
+          </li>
+          <li class="card skill-card">
+            <h3>Responsive CSS3</h3>
+            <p>
+              Building fluid layouts with CSS Grid, Flexbox, custom properties, and motion-reduced
+              styles that adapt cleanly from phones to wide desktops.
+            </p>
+          </li>
+          <li class="card skill-card">
+            <h3>Vanilla JavaScript</h3>
+            <p>
+              Writing modular, dependency-free scripts for accessible disclosures, navigation state
+              synchronization, and client-side form validation.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section: Uses independent <article> elements for each project -->
+    <section class="section" aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <header class="section-header section-header-row">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="featured-projects-heading">Featured Projects</h2>
+            <p class="section-intro">
+              Sample internship project entries demonstrating semantic structure and accessible UI
+              patterns. Replace or expand with your own work.
+            </p>
+          </div>
+          <a class="link-arrow" href="projects.html">View all projects</a>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project-card" aria-labelledby="proj-home-1">
+            <figure class="project-media">
+              <img
+                src="assets/images/project-semantic-docs.svg"
+                alt="Interface preview showing a sidebar navigation layout and structured semantic documentation cards"
+                width="640"
+                height="400"
+              >
+              <figcaption>Conceptual UI layout for a semantic HTML documentation guide.</figcaption>
+            </figure>
+            <div class="project-body">
+              <p class="project-meta">
+                <span>HTML5 &amp; CSS3</span>
+                <time datetime="2026-10">October 2026</time>
+              </p>
+              <h3 id="proj-home-1">Semantic Documentation Layout</h3>
+              <p>
+                A multi-section technical documentation template structured with landmark regions,
+                definition lists, and keyboard-friendly skip links.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>ARIA</li>
+              </ul>
+              <a class="link-arrow" href="projects.html#project-semantic-docs">Read project details</a>
+            </div>
+          </article>
+
+          <article class="card project-card" aria-labelledby="proj-home-2">
+            <figure class="project-media">
+              <img
+                src="assets/images/project-a11y-form.svg"
+                alt="Interface preview displaying an accessible form alongside a WCAG AA contrast badge"
+                width="640"
+                height="400"
+              >
+              <figcaption>Accessible form validation and live-region feedback study.</figcaption>
+            </figure>
+            <div class="project-body">
+              <p class="project-meta">
+                <span>Accessibility &amp; JS</span>
+                <time datetime="2026-11">November 2026</time>
+              </p>
+              <h3 id="proj-home-2">Accessible Form Validation Pattern</h3>
+              <p>
+                A client-side form pattern featuring explicit label associations, error summaries,
+                <code>aria-invalid</code> state management, and polite status announcements.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5 Forms</li>
+                <li>Vanilla JS</li>
+                <li>WCAG 2.2</li>
+              </ul>
+              <a class="link-arrow" href="projects.html#project-a11y-form">Read project details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Complementary Landmark (<aside>): Placed at top level outside <main> for clean ARIA landmark hierarchy -->
+  <aside class="aside-band" aria-labelledby="aside-home-heading">
+    <div class="container aside-card">
+      <div>
+        <h2 id="aside-home-heading">Open to Frontend &amp; Accessibility Internships</h2>
+        <p>
+          This portfolio is structured as an editable internship showcase template. Every page uses
+          standards-compliant HTML5, tested keyboard navigation, and zero external CSS/JS frameworks.
+        </p>
+      </div>
+      <a class="btn btn-primary" href="contact.html">Contact Me</a>
+    </div>
+  </aside>
+
+  <!-- Site Footer Landmark -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Jordan Taylor</p>
+        <p class="footer-note">
+          Editable personal portfolio template built with semantic HTML5, CSS3, and Vanilla
+          JavaScript.
+        </p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Contact Details</h2>
+        <address class="footer-address">
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <span>City, Country (Placeholder Location)</span>
+        </address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>
+        &copy; <time datetime="2026">2026</time> Jordan Taylor (Placeholder Portfolio). Built for
+        HTML5 Semantic Structure &amp; Accessibility.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

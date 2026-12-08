@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" rx="16" fill="#0f172a"/>
+  <rect x="28" y="28" width="584" height="344" rx="12" fill="#f8fafc"/>
+  <rect x="28" y="28" width="584" height="56" rx="12" fill="#0f766e"/>
+  <rect x="56" y="48" width="160" height="16" rx="4" fill="#ffffff"/>
+  <rect x="470" y="44" width="116" height="24" rx="12" fill="#134e4a"/>
+  <rect x="56" y="108" width="256" height="236" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="76" y="130" width="130" height="14" rx="4" fill="#0f172a"/>
+  <rect x="76" y="160" width="216" height="38" rx="6" fill="#f1f5f9" stroke="#0f766e" stroke-width="2"/>
+  <rect x="76" y="214" width="216" height="38" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="76" y="272" width="120" height="42" rx="8" fill="#0f766e"/>
+  <rect x="336" y="108" width="248" height="236" rx="10" fill="#0f172a"/>
+  <circle cx="460" cy="186" r="46" fill="none" stroke="#34d399" stroke-width="10"/>
+  <text x="460" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">AA</text>
+  <rect x="372" y="262" width="176" height="14" rx="4" fill="#38bdf8"/>
+  <rect x="392" y="290" width="136" height="12" rx="4" fill="#94a3b8"/>
+</svg>
